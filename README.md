@@ -1,3 +1,2 @@
-# Magento 2
-
-Repositório de módulos para Magento 2
+# magento2-blog
+Store blog post management module
